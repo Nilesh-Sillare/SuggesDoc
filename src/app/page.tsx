@@ -357,7 +357,7 @@ function LandingPage() {
               <path d="M3 12h4l2 7 4-14 2 7h6" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
-          <span className="font-serif text-2xl font-bold text-[#0D3B3E] dark:text-white">SuggestDoc</span>
+          <span className="font-serif text-2xl font-bold text-[#0D3B3E] dark:text-white">SuggesDoc</span>
         </div>
 
         <nav className="hidden items-center gap-2 md:flex">
