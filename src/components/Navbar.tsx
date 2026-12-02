@@ -93,7 +93,7 @@ export default function Navbar() {
           </span>
           <span className="font-serif text-2xl font-bold leading-none sm:text-3xl">
             <span className="bg-gradient-to-r from-[#2E8B9E] to-[#3FA9D6] bg-clip-text text-transparent dark:from-[#5FD0E6] dark:to-[#8FD9FF]">
-              Suggest
+              Sugges
             </span>
             <span className="bg-gradient-to-r from-[#4FBE8E] to-[#2E8B9E] bg-clip-text text-transparent dark:from-[#6FE3B2] dark:to-[#4FBE8E]">
               Doc

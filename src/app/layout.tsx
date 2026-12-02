@@ -4,7 +4,7 @@ import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'SuggestDoc | Find the right doctor, without the guesswork',
+  title: 'SuggesDoc | Find the right doctor, without the guesswork',
   description:
     'Pick a symptom, see which doctors can help near you in Maharashtra, and join a live token queue.',
 }
