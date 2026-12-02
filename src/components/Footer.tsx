@@ -49,7 +49,7 @@ export default function Footer() {
                     <path d="M3 12h4l2 7 4-14 2 7h6" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </span>
-                <span className="font-serif text-2xl font-bold">SuggestDoc</span>
+                <span className="font-serif text-2xl font-bold">SuggesDoc</span>
               </div>
               <p className="mt-3 max-w-sm text-sm text-[#A9C6C4]">
                 Find the right doctor, without the guesswork. Pick a symptom, see who can help, and
